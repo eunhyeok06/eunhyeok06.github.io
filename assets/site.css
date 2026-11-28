@@ -106,3 +106,16 @@
     footer { padding-bottom: 2rem; }
     @media (max-width: 560px) { .site-index { grid-template-columns: 1fr; } }
 
+
+/* Portfolio-first hierarchy: information on the landing page, optional depth on linked pages. */
+.detail-link { margin-top: 1.15rem; font-size: .9rem; }
+.detail-link a, .text-link { color: var(--horn); text-decoration: none; font-size: .9rem; }
+.detail-link a:hover, .text-link:hover { text-decoration: underline; }
+.education-item h3 { font-size: 1.35rem; margin-bottom: .6rem; }
+.education-item .tag { font-size: .8rem; }
+.education-links { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem; margin-top: 1.25rem; }
+.personal-note { border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: .9rem; }
+.personal-note p { margin-bottom: .35rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: .55rem; }
+.footer-links a { color: var(--mute); }
+.footer-links a[aria-current="page"] { color: var(--horn); }

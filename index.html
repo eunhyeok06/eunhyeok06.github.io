@@ -17,14 +17,14 @@
         <p class="alias">Justin Kim</p>
         <p class="role">Seoul National University<br>Computer Science &amp; Engineering<br>Business Administration (second major)<br>Seoul, Republic of Korea</p>
       </div>
-      <nav aria-label="Primary navigation">
+      <nav aria-label="Portfolio navigation">
         <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="personal.html">Interests &amp; Hobbies</a></li>
-          <li><a href="skills.html">Technical Skills</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="academics.html">Academics &amp; CV</a></li>
-          <li><a href="activities.html">Activities</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#interests">Professional Interests</a></li>
+          <li><a href="#academics">Education &amp; CV</a></li>
+          <li><a href="#activities">Activities</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -36,6 +36,7 @@
     <div>
       <main id="main">
         <section id="about" aria-labelledby="about-title">
+          <p class="eyebrow">Software development &amp; interactive systems</p>
           <h1 class="headline" id="about-title">Hi, I'm Eunhyeok. I build <em>games, interfaces</em> and the logic underneath.</h1>
           <p class="intro">
             I study Computer Science and Engineering and Business Administration at Seoul National University.
@@ -46,21 +47,72 @@
           <dl class="facts">
             <div><dt>Studying</dt><dd>Computer Science and Engineering; Business Administration (second major)</dd></div>
             <div><dt>Focus</dt><dd>Software engineering, game systems, interactive software, product strategy</dd></div>
-            <div><dt>I speak</dt><dd>Korean (native), English (professional), Spanish (conversational), Chinese (basic)</dd></div>
+            <div><dt>Interests</dt><dd>Game development, HCI, software engineering</dd></div>
           </dl>
         </section>
-<section aria-labelledby="explore-title">
-<h2 id="explore-title">Explore</h2>
-<div class="site-index">
-<a class="entry" id="beyond" href="personal.html"><strong>Interests &amp; Hobbies</strong><span>Technology, business, games, music, and the arts.</span><span class="entry-link">Explore →</span></a>
-<a class="entry" id="skills" href="skills.html"><strong>Technical Skills</strong><span>Programming languages, frameworks, tools, and engineering foundations.</span><span class="entry-link">Explore →</span></a>
-<a class="entry" id="projects" href="projects.html"><strong>Projects</strong><span>Selected game and web development projects.</span><span class="entry-link">Explore →</span></a>
-<a class="entry" id="courses" href="academics.html"><strong>Academics &amp; CV</strong><span>Education, study direction, languages, and résumé.</span><span class="entry-link">Explore →</span></a>
-<a class="entry" id="activities" href="activities.html"><strong>Activities</strong><span>Mentoring, student organizations, and collaboration.</span><span class="entry-link">Explore →</span></a>
-</div>
-<span id="cv"></span><span id="ai-usage"></span>
-</section>
-<section id="contact" aria-labelledby="contact-title">
+        <section id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Projects</h2>
+          <div class="cards">
+            <article class="card">
+              <span class="tag">Web / TypeScript</span>
+              <h3>Poker Web Prototype</h3>
+              <p>Browser-based poker prototype focused on interaction flow, state handling, UI behavior, and game logic.</p>
+              <ul class="chips"><li>TypeScript</li><li>React</li><li>Vite</li></ul>
+            </article>
+            <article class="card">
+              <span class="tag">Game</span>
+              <h3>The Revelation</h3>
+              <p>2D side-scrolling hack-and-slash roguelite game project.</p>
+              <ul class="chips"><li>C#</li><li>Unity</li></ul>
+            </article>
+          </div>
+        </section>
+        <section id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Technical Skills</h2>
+          <dl class="rows">
+            <div><dt>Programming</dt><dd><ul class="chips"><li>C</li><li>C++</li><li>Java</li><li>C#</li><li>Python</li><li>JavaScript</li><li>TypeScript</li></ul></dd></div>
+            <div><dt>Game &amp; web</dt><dd><ul class="chips"><li>Unity</li><li>Unity Editor API</li><li>NeoForge</li><li>HTML</li><li>CSS</li><li>React</li><li>Vite</li></ul></dd></div>
+            <div><dt>Computer systems</dt><dd><ul class="chips"><li>Verilog</li><li>Scala</li><li>Chisel</li><li>RISC-V</li></ul></dd></div>
+            <div><dt>Development tools</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>Gradle</li><li>npm</li></ul></dd></div>
+          </dl>
+          <p class="detail-link"><a href="skills.html">Full technical profile <span aria-hidden="true">→</span></a></p>
+        </section>
+        <section id="interests" aria-labelledby="interests-title">
+          <h2 id="interests-title">Professional Interests</h2>
+          <dl class="rows">
+            <div><dt>Software engineering</dt><dd>Software architecture, game systems, and development tools.</dd></div>
+            <div><dt>Interactive systems</dt><dd>Human-computer interaction (HCI), frontend engineering, and interactive media.</dd></div>
+            <div><dt>Business &amp; product</dt><dd>Entrepreneurship, product strategy, startup development, and intellectual property business.</dd></div>
+          </dl>
+        </section>
+        <section id="academics" aria-labelledby="academics-title">
+          <h2 id="academics-title">Education</h2>
+          <div class="education-item">
+            <span class="tag">Seoul, Republic of Korea</span>
+            <h3>Seoul National University</h3>
+            <p>Computer Science and Engineering</p>
+            <p class="muted">Second major: Business Administration</p>
+          </div>
+          <p class="skill-note gap">Academic foundations include data structures and algorithms, digital logic, computer architecture, mathematics, and statistics.</p>
+          <div class="education-links" id="cv"><a class="button" href="assets/CV.pdf">Download CV</a> <a class="text-link" href="academics.html">Academic profile &amp; coursework →</a></div>
+          <span id="courses"></span>
+        </section>
+        <section id="activities" aria-labelledby="activities-title">
+          <h2 id="activities-title">Activities</h2>
+          <div class="cards">
+            <article class="card">
+              <span class="tag">Mentoring</span>
+              <h3>Korean Language Exchange</h3>
+              <p>Mentored international students, supporting Korean conversation practice and cross-cultural communication.</p>
+            </article>
+            <article class="card">
+              <span class="tag">Club</span>
+              <h3>SNUGDC</h3>
+              <p>SNU Game Development Club: game planning, programming, and collaborative project development.</p>
+            </article>
+          </div>
+        </section>
+        <section id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">Contact</h2>
           <p class="muted">For project discussions, collaboration, or questions, reach me by email or GitHub.</p>
           <dl class="rows gap">
@@ -68,9 +120,10 @@
             <div><dt>GitHub</dt><dd><a href="https://github.com/eunhyeok06">github.com/eunhyeok06</a></dd></div>
           </dl>
         </section>
-        
+        <div class="personal-note" id="beyond"><p class="muted">Outside of development, I have a few other interests.</p><a class="text-link" href="personal.html">More about me — interests &amp; hobbies →</a></div>
+        <span id="ai-usage"></span>
       </main>
-      <footer><p>&copy; 2026 Eunhyeok Kim · <a href="site.html">About this site &amp; AI usage</a></p></footer>
+      <footer><p>&copy; 2026 Eunhyeok Kim</p><nav class="footer-links" aria-label="Additional pages"><a href="index.html">Portfolio</a><a href="personal.html">Personal</a><a href="site.html">About this site &amp; AI usage</a></nav></footer>
     </div>
   </div>
 </body>
