@@ -3,98 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal website of Eunhyeok Kim, studying Computer Science and Engineering and Business Administration at Seoul National University, with interests in software engineering, games, and interactive systems.">
+  <meta name="description" content="Personal website of Eunhyeok Kim, Seoul National University.">
   <title>Eunhyeok Kim</title>
-  <style>
-    :root {
-      --bg: #12141a;
-      --panel: #1a1d26;
-      --line: #2e323f;
-      --text: #f1ece3;
-      --mute: #a9a7ae;
-      --red: #d23a40;
-      --horn: #e6c796;
-      --display: "Bahnschrift", "DIN Alternate", "Arial Narrow", Arial, sans-serif;
-      --body: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: var(--bg); }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-    body { margin: 0; color: var(--text); font: 16px/1.65 var(--body); overflow-wrap: break-word; }
-    a { color: var(--text); text-underline-offset: 0.25em; text-decoration-color: var(--red); }
-    a:hover { color: var(--horn); }
-    a:focus-visible { outline: 2px solid var(--horn); outline-offset: 3px; }
-    h1, h2, h3, h4, p { margin: 0; }
-    h1, h2, h3 { font-family: var(--display); line-height: 1.1; }
-
-    .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 5; background: var(--red); color: #fff; padding: 0.6rem 1rem; }
-    .skip-link:focus { top: 1rem; }
-
-    .layout { max-width: 1160px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 4.5rem; }
-
-    .side { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 3rem 0 2rem; display: flex; flex-direction: column; gap: 1.5rem; }
-    .avatar { width: 148px; aspect-ratio: 1; object-fit: cover; border-radius: 12px; border: 2px solid var(--red); display: block; }
-    .name { font-family: var(--display); font-size: 2.4rem; font-weight: 700; line-height: 1.05; }
-    .alias { color: var(--horn); margin-top: 0.35rem; }
-    .role { color: var(--mute); font-size: 0.95rem; margin-top: 0.35rem; }
-    .side nav ul { list-style: none; margin: 0; padding: 0; }
-    .side nav a { display: block; padding: 0.22rem 0 0.22rem 0.9rem; border-left: 2px solid var(--line); text-decoration: none; color: var(--mute); font-size: 0.93rem; }
-    .side nav a:hover, .side nav a:focus-visible { border-left-color: var(--red); color: var(--text); }
-    .side-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: auto; }
-    .button { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .button:hover { border-color: var(--horn); }
-    .button.primary { background: var(--red); border-color: var(--red); color: #fff; }
-
-    main { min-width: 0; padding: 3rem 0 4rem; }
-    section { padding: 3.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
-    section:first-child { border-top: 0; padding-top: 1rem; }
-    h2 { font-size: 1.7rem; margin-bottom: 1.5rem; }
-    h2::before { content: ""; display: block; width: 2.5rem; height: 4px; background: var(--red); margin-bottom: 0.9rem; }
-
-    .headline { font-size: clamp(2.1rem, 4.6vw, 3.4rem); max-width: 17ch; }
-    .headline em { color: var(--horn); font-style: normal; }
-    .intro { margin-top: 1.4rem; max-width: 62ch; color: var(--mute); font-size: 1.07rem; }
-
-    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.8rem; margin: 2rem 0 0; }
-    .facts div { background: var(--panel); border-radius: 8px; padding: 1rem 1.1rem; }
-    dt { color: var(--horn); font-size: 0.85rem; font-weight: 600; }
-    dd { margin: 0.3rem 0 0; }
-
-    .rows { margin: 0; }
-    .rows > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 1.5rem; padding: 0.95rem 0; border-top: 1px solid var(--line); }
-    .rows dd { margin: 0; }
-
-    .chips { display: flex; flex-wrap: wrap; gap: 0.45rem; list-style: none; margin: 0; padding: 0; }
-    .chips li { border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.75rem; font-size: 0.88rem; background: var(--panel); }
-
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 1.4rem; }
-    .card h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-    .card p { color: var(--mute); }
-    .tag { display: block; color: var(--horn); font-size: 0.85rem; margin-bottom: 0.5rem; }
-
-    .skill-note { color: var(--mute); font-size: 0.88rem; margin-top: 0.5rem; }
-    .card .chips { margin-top: 1rem; }
-    .card .chips li { background: var(--bg); font-size: 0.8rem; }
-
-    h3.sub { font-size: 1.15rem; margin: 2rem 0 0.8rem; }
-    .muted { color: var(--mute); max-width: 62ch; }
-    .gap { margin-top: 1.5rem; }
-    footer { color: var(--mute); font-size: 0.85rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-
-    @media (max-width: 860px) {
-      .layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 1.25rem; }
-      .side { position: static; height: auto; overflow: visible; padding-bottom: 1rem; }
-      .avatar { width: 108px; }
-      .side nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-      .side nav a { border: 1px solid var(--line); border-radius: 999px; padding: 0.3rem 0.85rem; }
-      .side-links { margin-top: 0; }
-      main { padding-top: 1rem; }
-    }
-    @media (max-width: 560px) {
-      .rows > div { grid-template-columns: 1fr; gap: 0.35rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -102,21 +13,19 @@
     <header class="side">
       <img class="avatar" src="assets/profile.jpg" alt="Profile icon: a black bull with red horns">
       <div>
-        <p class="name">Eunhyeok Kim</p>
+        <a class="brand-home" href="index.html"><p class="name">Eunhyeok Kim</p></a>
         <p class="alias">Justin Kim</p>
         <p class="role">Seoul National University<br>Computer Science &amp; Engineering<br>Business Administration (second major)<br>Seoul, Republic of Korea</p>
       </div>
       <nav aria-label="Primary navigation">
         <ul>
-          <li><a href="#about">About Me</a></li>
-          <li><a href="#beyond">Beyond Code</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Technical Skills</a></li>
-          <li><a href="#activities">Activities</a></li>
-          <li><a href="#courses">Courses</a></li>
-          <li><a href="#cv">CV / Resume</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="personal.html">Interests &amp; Hobbies</a></li>
+          <li><a href="skills.html">Technical Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="academics.html">Academics &amp; CV</a></li>
+          <li><a href="activities.html">Activities</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a href="#ai-usage">AI Usage</a></li>
         </ul>
       </nav>
       <div class="side-links">
@@ -124,7 +33,6 @@
         <a class="button" href="https://github.com/eunhyeok06">GitHub</a>
       </div>
     </header>
-
     <div>
       <main id="main">
         <section id="about" aria-labelledby="about-title">
@@ -141,120 +49,18 @@
             <div><dt>I speak</dt><dd>Korean (native), English (professional), Spanish (conversational), Chinese (basic)</dd></div>
           </dl>
         </section>
-
-        <section id="beyond" aria-labelledby="beyond-title">
-          <h2 id="beyond-title">Beyond Code</h2>
-          <p class="muted">I am interested in the intersection of technology, business, and the arts. Outside development, I enjoy playing games, listening to music, and exploring fictional worlds.</p>
-          <h3 class="sub">Interests</h3>
-          <dl class="rows">
-            <div><dt>Technology</dt><dd>Game systems, software architecture, frontend engineering, human-computer interaction, and interactive media.</dd></div>
-            <div><dt>Business</dt><dd>Entrepreneurship, startup strategy, product development, and intellectual property (IP) business.</dd></div>
-            <div><dt>Creative arts</dt><dd>Narrative design, worldbuilding, music production, and sound design.</dd></div>
-          </dl>
-          <h3 class="sub">Hobbies</h3>
-          <div class="cards">
-            <article class="card">
-              <h3>Gaming</h3>
-              <p>I enjoy indie games, narrative-driven games, and roguelites. Some of my favorites are Undertale, Hades, SANABI, OneShot, and The Binding of Isaac.</p>
-            </article>
-            <article class="card">
-              <h3>Music</h3>
-              <p>I enjoy rock music, especially guitar-driven tracks with distinctive riffs and solos. I also like exploring songwriting and music production.</p>
-            </article>
-            <article class="card">
-              <h3>Film &amp; Theatre</h3>
-              <p>I enjoy watching films and musicals, especially heartfelt stories and memorable characters.</p>
-            </article>
-            <article class="card">
-              <h3>Worldbuilding</h3>
-              <p>I enjoy creating fictional worlds, developing their stories and characters, and imagining how they could be explored through different media.</p>
-            </article>
-          </div>
-        </section>
-
-        <section id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title">Projects</h2>
-          <div class="cards">
-            <article class="card">
-              <span class="tag">Web / TypeScript</span>
-              <h3>Poker Web Prototype</h3>
-              <p>Browser-based poker prototype focused on interaction flow, state handling, UI behavior, and game logic.</p>
-            </article>
-            <article class="card">
-              <span class="tag">Game</span>
-              <h3>The Revelation</h3>
-              <p>2D side-scrolling hack-and-slash roguelite game project.</p>
-            </article>
-          </div>
-        </section>
-
-        <section id="skills" aria-labelledby="skills-title">
-          <h2 id="skills-title">Technical Skills</h2>
-          <p class="muted">Technologies and development practices used across projects and coursework.</p>
-          <dl class="rows gap">
-            <div><dt>Programming</dt><dd><ul class="chips"><li>C</li><li>C++</li><li>Java</li><li>C#</li><li>Python</li><li>JavaScript</li><li>TypeScript</li></ul></dd></div>
-            <div><dt>Web development</dt><dd><ul class="chips"><li>HTML</li><li>CSS</li><li>React</li><li>Vite</li><li>npm</li><li>GitHub Pages</li></ul><p class="skill-note">Responsive interfaces, component-based UI, state management, and browser storage.</p></dd></div>
-            <div><dt>Game development</dt><dd><ul class="chips"><li>Unity</li><li>Unity Editor API</li><li>NeoForge</li><li>Gradle</li></ul><p class="skill-note">Gameplay systems, 2D development, content tooling, and Minecraft modding.</p></dd></div>
-            <div><dt>Systems &amp; hardware</dt><dd><ul class="chips"><li>Verilog</li><li>Scala</li><li>Chisel</li><li>RISC-V</li></ul><p class="skill-note">Coursework in digital logic and computer architecture, including CPU datapaths and control logic.</p></dd></div>
-            <div><dt>Development workflow</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Visual Studio</li><li>CLion</li><li>IntelliJ IDEA</li><li>Replit</li></ul><p class="skill-note">Version control, debugging, build configuration, and technical documentation.</p></dd></div>
-            <div><dt>Engineering foundations</dt><dd><ul class="chips"><li>Data structures &amp; algorithms</li><li>Object-oriented programming</li><li>Software design</li><li>Discrete mathematics</li><li>Calculus</li><li>Statistics &amp; probability</li></ul></dd></div>
-            <div><dt>Project &amp; product</dt><dd><ul class="chips"><li>Project planning</li><li>Team coordination</li><li>Game system design</li><li>Technical documentation</li></ul><p class="skill-note">Connecting technical decisions with development scope, user experience, and product direction.</p></dd></div>
-          </dl>
-        </section>
-
-        <section id="activities" aria-labelledby="activities-title">
-          <h2 id="activities-title">Activities</h2>
-          <div class="cards">
-            <article class="card">
-              <span class="tag">Mentoring</span>
-              <h3>Korean Language Exchange</h3>
-              <p>Mentored international students, supporting Korean conversation practice and cross-cultural communication.</p>
-            </article>
-            <article class="card">
-              <span class="tag">Club</span>
-              <h3>SNUGDC</h3>
-              <p>SNU Game Development Club: game planning, programming, and collaborative project development.</p>
-            </article>
-          </div>
-        </section>
-
-        <section id="courses" aria-labelledby="courses-title">
-          <h2 id="courses-title">Courses</h2>
-          <p class="muted">
-            I want to grow as a developer who can understand systems, build interactive software, and connect technical
-            implementation with creative and product decisions.
-          </p>
-          <h3 class="sub">Study direction</h3>
-          <dl class="rows">
-            <div><dt>Computer Science Core</dt><dd>Problem solving, programming discipline, computational thinking, and reasoning about complex software.</dd></div>
-            <div><dt>Software Engineering</dt><dd>How reliable programs are designed, implemented, debugged, documented, and improved over time.</dd></div>
-            <div><dt>Interactive Media</dt><dd>How games, interfaces, and interactive systems create meaningful user experiences.</dd></div>
-            <div><dt>Product Thinking</dt><dd>Connecting technical work with user needs, planning, communication, and sustainable project direction.</dd></div>
-            <div><dt>Communication</dt><dd>Explaining ideas clearly through writing, presentation, portfolio materials, and collaboration.</dd></div>
-          </dl>
-          <h3 class="sub">Fall 2026 course plan</h3>
-          <ul class="chips">
-            <li>Statistics</li>
-            <li>Statistics Lab</li>
-            <li>Computer Architecture</li>
-            <li>Data Structures</li>
-            <li>College Writing 2: Science and Technology Writing</li>
-            <li>Elementary Spanish 2</li>
-          </ul>
-        </section>
-
-        <section id="cv" aria-labelledby="cv-title">
-          <h2 id="cv-title">CV / Resume</h2>
-          <dl class="rows">
-            <div><dt>Education</dt><dd>Seoul National University — Computer Science and Engineering; Business Administration (second major), in progress.</dd></div>
-            <div><dt>Experience</dt><dd>Game development, interactive web development, software prototyping, and collaborative project planning.</dd></div>
-            <div><dt>Spoken languages</dt><dd>Korean (native), English (professional and academic working proficiency), Spanish (conversational), Chinese (basic conversational).</dd></div>
-            <div><dt>Technical profile</dt><dd>See <a href="#skills">Technical Skills</a> and <a href="#projects">Projects</a> for the expanded overview.</dd></div>
-          </dl>
-          <p class="gap"><a class="button" href="assets/CV.pdf">Open CV PDF</a></p>
-        </section>
-
-        <section id="contact" aria-labelledby="contact-title">
+<section aria-labelledby="explore-title">
+<h2 id="explore-title">Explore</h2>
+<div class="site-index">
+<a class="entry" id="beyond" href="personal.html"><strong>Interests &amp; Hobbies</strong><span>Technology, business, games, music, and the arts.</span><span class="entry-link">Explore →</span></a>
+<a class="entry" id="skills" href="skills.html"><strong>Technical Skills</strong><span>Programming languages, frameworks, tools, and engineering foundations.</span><span class="entry-link">Explore →</span></a>
+<a class="entry" id="projects" href="projects.html"><strong>Projects</strong><span>Selected game and web development projects.</span><span class="entry-link">Explore →</span></a>
+<a class="entry" id="courses" href="academics.html"><strong>Academics &amp; CV</strong><span>Education, study direction, languages, and résumé.</span><span class="entry-link">Explore →</span></a>
+<a class="entry" id="activities" href="activities.html"><strong>Activities</strong><span>Mentoring, student organizations, and collaboration.</span><span class="entry-link">Explore →</span></a>
+</div>
+<span id="cv"></span><span id="ai-usage"></span>
+</section>
+<section id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">Contact</h2>
           <p class="muted">For project discussions, collaboration, or questions, reach me by email or GitHub.</p>
           <dl class="rows gap">
@@ -262,19 +68,9 @@
             <div><dt>GitHub</dt><dd><a href="https://github.com/eunhyeok06">github.com/eunhyeok06</a></dd></div>
           </dl>
         </section>
-
-        <section id="ai-usage" aria-labelledby="ai-usage-title">
-          <h2 id="ai-usage-title">AI Usage</h2>
-          <p class="muted">Disclosure of AI assistance used to create this website.</p>
-          <dl class="rows gap">
-            <div><dt>Codex</dt><dd>Initial version. Prompt: "Build a static personal website in the repo root. Make the page responsive and accessible."</dd></div>
-            <div><dt>Claude Code</dt><dd>Redesign. Request (translated from Korean): "Update my GitHub homepage, the one that introduces me."</dd></div>
-            <div><dt>ChatGPT</dt><dd>Portfolio content review and revision: expanded technical skills, academic profile, and personal interests while retaining the redesign.</dd></div>
-          </dl>
-        </section>
+        
       </main>
-      <footer>
-        <p>&copy; 2026 Eunhyeok Kim. Built for GitHub Pages.</p>      </footer>
+      <footer><p>&copy; 2026 Eunhyeok Kim · <a href="site.html">About this site &amp; AI usage</a></p></footer>
     </div>
   </div>
 </body>
